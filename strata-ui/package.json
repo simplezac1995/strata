@@ -69,7 +69,7 @@
     "rollup-plugin-visualizer": "^7.1.1",
     "axe-core": "^4.10.3",
     "typescript": "~6.0.2",
-    "vite": "8.2.4",
+    "vite": "8.2.6",
     "vitest": "^4.1.12",
     "web-vitals": "^6.2.1"
   }
